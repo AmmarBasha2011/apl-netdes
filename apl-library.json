@@ -1,20 +1,20 @@
 {
-  "name": "netdes",
-  "package": "NetDes",
-  "version": "1.0.0",
-  "title": "مكتبة netdes — مكتبة NetDes للغة APL للغة APL",
-  "description": "مكتبة NetDes للغة APL. كلمات عربية للغة APL تلف حزمة NetDes.",
-  "entry": "netdes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "NetDes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "netdes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-netdes"
+ "name": "netdes",
+ "package": "NetDes",
+ "version": "1.0.0",
+ "title": "مكتبة netdes للغة APL",
+ "description": "مكتبة NetDes للغة APL. كلمات عربية للغة APL تلف حزمة NetDes.",
+ "entry": "netdes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "NetDes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "netdes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-netdes"
 }
